@@ -5,7 +5,7 @@ public class GreeterTests
     [Fact]
     public void Say_ReturnsGreeting()
     {
-        Assert.Equal("Hi, World!", Greeter.Say("World"));
+        Assert.Equal("Hello, World!", Greeter.Say("World"));
     }
  
     [Fact]
